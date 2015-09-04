@@ -16,6 +16,7 @@ burstcoin-jminer-0.3.6-RELEASE
 - AMD and nVIDIA supported
 - Windows, Linux and Mac supported
 - for a QUICKSTART check README.txt
+
 https://github.com/de-luxe/burstcoin-jminer/releases
 
 About:
