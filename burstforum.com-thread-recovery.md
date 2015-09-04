@@ -25,7 +25,7 @@ BurstDev: BURST-QHCJ-9HB5-PTGC-5Q8J9
 
 To understand the importance, look at the following CPU and I/O usage, 2 Blocks mined with CPU and than 2 Blocks mined with GPU-Support. Sorry there is no GPU graph ... it was ca. 50% i guess. (Please login here to see full size pictures ...)
 
-cpu_vs_gpu.jpg 
+![poc-mining: CPU vs. GPU](http://i.imgur.com/zSr39cJ.jpg)
 
 I give you some numbers to decide, if its worth following this thread.
 
@@ -41,7 +41,7 @@ PC-2: 56TB plots:
 As you can see we have some benefits, finish rounds faster means: commit all deadlines, even on fast blocks and less hardware usage, sure this will save energy :)
 
 Here is another screen, take a look a GPU Load (280x@85TB)
-jminer_cpu_gpu.jpg 
+![GPU & CPU & IO @ 85TB](http://i.imgur.com/YYy8EL8.jpg)
 
 Sounds to good to be true, indeed ... there is still a lot of work and a lot of issues to fix ...
 
@@ -52,7 +52,7 @@ known issues / todo:
 - optimize number of parts per chunk calculation [thx blago]
 
 burstcoin-jminer-0.3.4-SNAPSHOT:
-0.3.4.gif 
+![screenshot of 0.3.4 version.](http://i.imgur.com/pDif9Bw.gif)
 
 http://www.howtogeek.com/howto/19982/how-to-make-the-windows-command-prompt-wider
 
