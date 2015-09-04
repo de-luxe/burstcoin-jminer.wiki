@@ -57,6 +57,7 @@ burstcoin-jminer-0.3.4-SNAPSHOT:
 http://www.howtogeek.com/howto/19982/how-to-make-the-windows-command-prompt-wider
 
 to be continued soon ... 
+
  
 Attached Files:
 jminer_cmd_0.3.1.gif 
