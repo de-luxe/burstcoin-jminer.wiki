@@ -18,6 +18,7 @@
     passPhrase=<YOUR PASS PHRASE>
 
 
+
 # Index of all properties
 your 'jminer.properties' hasn't got to contain all properties listed here,
 most of them are optinal or there is a fallback/default value for it.
