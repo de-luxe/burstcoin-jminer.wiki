@@ -235,7 +235,7 @@ completely read ... depending on the power of your GPU.
 if staggersize is smaller than chunkPartNonces, staggersize will be used.
 e.g. play with +/- 160000 steps
 
-    chunkPartNonces= 960000 
+    chunkPartNonces=960000 
 
 
 >    NOTICE: for 'devPool': only one result per chunkPart will be committed,
