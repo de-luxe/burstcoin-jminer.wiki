@@ -76,7 +76,7 @@ first number in all plot-files
     numericAccountId=xxxxxxxxxxxxxxx
 
 
-### poolServer (required for pool)            - 
+### poolServer (required for pool)
 format is inclusive protocol and port e.g. 'http://pool.com:8125'
 
     poolServer=http://pool.com
