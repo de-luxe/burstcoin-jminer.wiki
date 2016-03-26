@@ -1,8 +1,26 @@
-# jminer.properties
+# Pool-Setup
+
+    plotPaths=D:/,C:/,E:/plots,F:/plots
+    numericAccountId=<YOUR NUMERIC ACCOUNT ID>
+    poolServer=http://pool.com:port
+
+# DevPool-Setup
+
+    devPool=true
+    plotPaths=D:/,C:/,E:/plots,F:/plots
+    numericAccountId=<YOUR NUMERIC ACCOUNT ID>
+    poolServer=http://pool.com:port
+    
+# Solo-Setup
+
+    plotPaths=D:/,C:/,E:/plots,F:/plots
+    poolMining=false
+    passPhrase=<YOUR PASS PHRASE>
+
+
+# Index of all properties
 your 'jminer.properties' hasn't got to contain all properties listed here,
 most of them are optinal or there is a fallback/default value for it.
-
-
 
 
 ## Plot-Files
