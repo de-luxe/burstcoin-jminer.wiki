@@ -1,3 +1,8 @@
+# Config-File
+The miner is configured in a text-file named 'jminer.properties'.
+This file has to be in the miner directory (same folder as '*.jar' file) 
+> To get started, use one of the following examples, 
+> The min. required settings for the different mining-modes.
 
 # DevPool-Setup
 uses all deadlines below a given target per block to calculate shares.
