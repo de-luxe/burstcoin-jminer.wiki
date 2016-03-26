@@ -214,6 +214,14 @@ this is useful to find the slow ones ... can help to optimize your setup.
 
     showDriveInfo=true
 
+for example ... you see in logs, that the last two drives solo down this mining setup
+
+    read 'C:/data/burst#70' (3TB 958GB) in '28s 444ms'
+    read 'C:/data/burst#72' (3TB 932GB) in '29s 114ms'
+    read 'C:/data/burst#61' (3TB 996GB) in '35s 390ms'
+    read 'C:/data/burst#68' (3TB 996GB) in '35s 685ms'
+
+
 
 
 ## Miner Memory Usage
