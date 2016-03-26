@@ -1,16 +1,19 @@
-# Pool-Setup
-
-    plotPaths=D:/,C:/,E:/plots,F:/plots
-    numericAccountId=<YOUR NUMERIC ACCOUNT ID>
-    poolServer=http://pool.com:port
 
 # DevPool-Setup
+uses all deadlines below a given target per block to calculate shares.
 
     devPool=true
     plotPaths=D:/,C:/,E:/plots,F:/plots
     numericAccountId=<YOUR NUMERIC ACCOUNT ID>
     poolServer=http://pool.com:port
     
+# Pool-Setup
+uses only the best deadline per block to calculate shares.
+
+    plotPaths=D:/,C:/,E:/plots,F:/plots
+    numericAccountId=<YOUR NUMERIC ACCOUNT ID>
+    poolServer=http://pool.com:port
+
 # Solo-Setup
 
     plotPaths=D:/,C:/,E:/plots,F:/plots
