@@ -208,7 +208,7 @@ or binary units (false) TiB/GiB/MiB (divided by 1024) - https://en.wikipedia.org
 
     byteUnitDecimal=false
 
-### showDriveInfo (default:false)         - 
+### showDriveInfo (default:false)
 set this to 'true' to show info about every drive on finish reading it,
 this is useful to find the slow ones ... can help to optimize your setup.
 
