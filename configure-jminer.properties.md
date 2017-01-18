@@ -1,3 +1,5 @@
+    WARNING: Windows7 in combination with jminer leads to constant growing memory usage, consider using another OS.
+
 # Config-File
 The miner is configured in a text-file named 'jminer.properties'.
 This file has to be in the miner directory (same folder as '*.jar' file) 
