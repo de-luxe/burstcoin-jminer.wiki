@@ -1,4 +1,4 @@
-    WARNING: Windows7 in combination with jminer leads to constant growing memory usage, consider using another OS.
+> WARNING: Windows7 in combination with jminer may lead to constant growing memory usage, consider using another OS, Windows 8 or Windows10 does not have this issue.
 
 # Config-File
 The miner is configured in a text-file named 'jminer.properties'.
