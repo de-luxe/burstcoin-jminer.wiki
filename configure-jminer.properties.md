@@ -6,16 +6,7 @@ This file has to be in the miner directory (same folder as '*.jar' file)
 > To get started, use one of the following examples. 
 > The min. required settings for the different mining-modes.
 
-# DevPool-Setup
-uses all deadlines below a given target per block to calculate shares.
-
-    devPool=true
-    plotPaths=D:/,C:/,E:/plots,F:/plots
-    numericAccountId=<YOUR NUMERIC ACCOUNT ID>
-    poolServer=http://pool.com:port
-    
 # Pool-Setup
-uses only the best deadline per block to calculate shares.
 
     plotPaths=D:/,C:/,E:/plots,F:/plots
     numericAccountId=<YOUR NUMERIC ACCOUNT ID>
@@ -26,10 +17,6 @@ uses only the best deadline per block to calculate shares.
     plotPaths=D:/,C:/,E:/plots,F:/plots
     poolMining=false
     passPhrase=<YOUR PASS PHRASE>
-
-
-
-
 
 
 # List of all properties
@@ -52,7 +39,8 @@ if you are moving/creating plot-files while mining, it could be disabled
     scanPathsEveryRound=false
 
 ### listPlotFiles (default:false)
-optional ... list all plotFiles on start, e.g. to use https://bchain.info/BURST/tools/overlap
+optional ... list all plotFiles on start. If walletServer/soloServer is configured, 
+it will show mined blocks and drive seeks/chunks of plotfile, too.
 
     listPlotFiles=true
 
@@ -101,24 +89,6 @@ time to wait until next retry to get winner from walletServer
 
     winnerRetryIntervalInMs=250
 
-### devPool (default:false)
-'true' for using devPools (V1 or V2), 'false' or empty if not
-on using devPool please read NOTICE in description of 'chunkPartNonces'
-
-    devPool=true
-
-### devPoolCommitsPerRound (default:3)
-how often the miner tries to commit shares to devPool not needed for other pools.
-
-    devPoolCommitsPerRound=6
-
-
->    NOTICE: 'devPool' wants all deadlines below a given target, this miner will only deliver
->            one deadline per chunkPart, so it can happen, that not all shares can be delivered
->            i suggest using lower 'chunkPartNonces' e.g. 160000 ... (1 result per 160000 nonces)
->            play with that on same block to test if you get more shares with lower 'chunkPartNonces'.
-
-
 
 ## Solo-mining
 
@@ -140,8 +110,18 @@ min. deadline to be committed.
 
     targetDeadline=750000
 
+### triggerServer (default: false)
+on 'true' miner emulates open wallet gui, to prevent wallet server from
+falling asleep (not sure if needed at all)
 
+    triggerServer=true
+    
+### recommitDeadlines (default: false)
+recommits deadlines below 1200 3 times in a interval of 5 sec.
+experimental feature to increase chance that deadline gets propagated
+e.g. on short disconnect or connected peers busy etc.
 
+    recommitDeadlines=true
 
 ## OpenCL
 The miner uses openCL for most of the mining calculations, ensure it is setup correctly.
@@ -239,12 +219,6 @@ e.g. play with +/- 160000 steps
 
     chunkPartNonces=960000 
 
-
->    NOTICE: for 'devPool': only one result per chunkPart will be committed,
->            without 'optDevPool' (witch is not implemented, yet)
->            consider using low chunkPartNonces size, to commit more.
->            (guess, there will not be multiple dl below target in small chunkPart)
-
 ### readerThreads (default:0)
 normally '0' means, the miner takes one thread per drive (plotPath) this is recommend.
 choosing a other number of 'readerThreads' can be useful on memory issues.
@@ -252,4 +226,3 @@ For example, if you mine on 4 drives (plotPaths), you can reduce the memory usag
 by setting 'readerThreads=2', this will reduce mining speed but save memory.
 
     readerThreads=10
-
