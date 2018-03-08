@@ -1,4 +1,5 @@
 > WARNING: Windows7 in combination with jminer may lead to constant growing memory usage, consider using another OS. Windows8 or Windows10 does not have this issue.
+> WARNING: Java8 is required, Java9 will cause issues.
 
 # Config-File
 The miner is configured in a text-file named 'jminer.properties'.
@@ -46,7 +47,7 @@ it will show mined blocks and drive seeks/chunks of plotfile, too.
 
 
 
-## Mining Mode
+## Mining Mode and Target Deadline
 
 ### poolMining (default:true)
 'true' for pool mining, 'false' for solo mining. ensure to configure the chosen mining-mode below.
@@ -54,6 +55,24 @@ For solo-mining you need to set
 
     poolMining=false
 
+### targetDeadline (optinal)
+min. deadline to be committed. Will be used for pool mining if 'forceLocalTargetDeadline=true'
+
+    targetDeadline=750000
+
+### forceLocalTargetDeadline (default:false)
+'true' will force jminer to use the targetDeadline specified below, 
+even if the pool says otherwise.  Only for pool mining! 'false' uses the default behavior for targetDeadline.
+https://www.youtube.com/watch?v=9lwogE31SiI
+
+    forceLocalTargetDeadline=true
+
+### dynamicTargetDeadline (default:false)
+'true' will overrule 'targetDeadline' and 'forceLocalTargetDeadline' settings.
+the miner will calculate the targetDeadline dynamic on poolMining.
+
+    dynamicTargetDeadline=true
+    
 
 
 
@@ -104,11 +123,6 @@ Solo means you send your PASS on commit results!
 secretPhrase/password of solo mining burst-account
 
     passPhrase=xxxxxxxxxxxxxx
-
-### targetDeadline (optinal)
-min. deadline to be committed. 
-
-    targetDeadline=750000
 
 ### triggerServer (default: false)
 on 'true' miner emulates open wallet gui, to prevent wallet server from
@@ -235,7 +249,7 @@ provided by pool (overwriting the targetDeadline specified in jminer.properties)
 
 ## Miner Memory Usage
  
-### chunkPartNonces (default:320000)
+### chunkPartNonces (default:960000)
 staggerSize defines number of nonces per chunk.
 the miner will split chunks in smaller pieces called chunkParts.
 this makes sense, to save memory and optimize speed.
@@ -253,3 +267,8 @@ For example, if you mine on 4 drives (plotPaths), you can reduce the memory usag
 by setting 'readerThreads=2', this will reduce mining speed but save memory.
 
     readerThreads=10
+
+
+
+
+
